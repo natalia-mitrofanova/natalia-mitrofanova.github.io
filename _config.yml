@@ -13,7 +13,7 @@ title                    : "Natalia Mitrofanova"
 title_separator          : "-"
 name                     : &name "Your Name"
 description              : &description "Natalia Mitrofanova academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
-url                      : https://nataliamitrofanova.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
+url                      : https://natalia-mitrofanova.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "natalia-mitrofanova/nataliamitrofanova.github.io"
@@ -26,7 +26,7 @@ author:
   avatar           : "profile.png"
   name             : "Natalia Mitrofanova"
   pronouns         : # example: "she/her"  
-  bio              : "Professor of English language"
+  bio              : "Professor of English linguistics"
   location         : "Tromsø, Norway"
   employer         : "UiT The Arctic University of Norway"
   uri              : # URL
