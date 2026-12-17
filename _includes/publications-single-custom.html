@@ -1,0 +1,52 @@
+<article class="publication-entry">
+
+  <h3 class="publication-entry__title">
+    {% if post.permalink %}
+      <a href="{{ post.url | relative_url }}">
+        {{ post.title }}
+      </a>
+    {% else %}
+      {{ post.title }}
+    {% endif %}
+  </h3>
+
+  {% if post.authors %}
+    <p class="publication-entry__authors">
+      <strong>Authors:</strong> {{ post.authors }}
+    </p>
+  {% endif %}
+
+  <p class="publication-entry__details">
+    {% if post.venue %}
+      <em>{{ post.venue }}</em>
+    {% endif %}
+
+    {% if post.date %}
+      {% if post.venue %}, {% endif %}
+      {{ post.date | date: "%Y" }}
+    {% endif %}
+
+    {% if post.pages %}
+      {% if post.venue or post.date %}, {% endif %}
+      pp. {{ post.pages }}
+    {% endif %}
+  </p>
+
+  {% if post.identifier %}
+    <p class="publication-entry__doi">
+      <strong>DOI:</strong>
+      <a href="{{ post.identifier }}" target="_blank" rel="noopener">
+        {{ post.identifier | remove: "https://doi.org/" }}
+      </a>
+    </p>
+  {% endif %}
+
+  {% if post.nva_url %}
+    <p class="publication-entry__metadata">
+      <a href="{{ post.nva_url }}" target="_blank" rel="noopener">
+        View full metadata
+      </a>
+    </p>
+  {% endif %}
+
+</article>
