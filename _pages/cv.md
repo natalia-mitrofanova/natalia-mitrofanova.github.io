@@ -9,56 +9,51 @@ redirect_from:
 
 {% include base_path %}
 
+A full version of my CV is available [here]().
+
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* Ph.D in Linguistics (2016)
+  * UiT The Arctic University of Norway 
+  * Dissertation: *Paths and Places: Aspects of Grammar and Acquisition* 
+* MA Theoretical and Applied Linguistics (2003)
+  * Moscow State Linguistic University 
 
-Work experience
+Positions
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* 2025 –
+  * Professor, UiT The Arctic University of Norway
+  * Center for Language, Brain and Learning: Leader of the Language Domain 2024–2027; Director 2027–2030
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
-
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
+* 2022–2025: Associate professor, UiT The Arctic University of Norway
+* 2019–2022: Assistant professor, UiT The Arctic University of Norway
+* 2016–2019: Postdoctoral researcher, UiT The Arctic University of Norway
+* 2012–2016: PhD researcher, UiT The Arctic University of Norway
   
-Skills
+Projects 
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* *Development, Attrition, and Resilience (DAR): Technology-Assisted Study of Language Changes in Ukrainian Refugee Children*
+  * 2027–2029
+  * PI – Forksystemet- Research Council of Norway (NOK 7,8 mill.)
 
-Publications
+* *Multilingual Onset, Variation & Attrition (MOVA): Language Development and Language Preservation of Ukrainian Refugee Children in Europe*
+  * 2026–2030
+  * PI - FRIPRO grant- Research Council of Norway (NOK 12 mill.)
+ 
+* *Multilingual Minds: Grammar interaction in multilingual acquisition*
+  * 2021–2027
+  * PI - FRIPRO grant Research Council of Norway (NOK 10 mill.)
+ 
+* *AcqVA Aurora Centre*
+  * 2020–2024
+  * co-PI of Theme 2 *MultiLingual Minds and Cross-linguistic Influence* –  Aurora Centre Grant (NOK 30 mill.)
+  * co-director of the AcqVA Aurora Lab
+ 
+* Centre for Advanced Study (CAS) Fellow, Oslo (Project: *MultiGender*)
+  * 2019–2020
+
+Recent publications
 ======
   <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
