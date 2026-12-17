@@ -51,9 +51,3 @@ Projects
  
 * Centre for Advanced Study (CAS) Fellow, Oslo (Project: *MultiGender*)
   * 2019–2020
-
-Recent publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
