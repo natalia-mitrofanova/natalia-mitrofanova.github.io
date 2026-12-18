@@ -23,7 +23,7 @@ repository               : "natalia-mitrofanova/natalia-mitrofanova.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "https://natalia-mitrofanova.github.io/files/NataliaMitrofanova.jpg"
+  avatar           : "https://natalia-mitrofanova.github.io/images/NataliaMitrofanova.jpg"
   name             : "Natalia Mitrofanova"
   pronouns         : # example: "she/her"  
   bio              : "Professor of English linguistics, leader Center for Language, Brain & Learning"
